@@ -99,11 +99,11 @@ export const projects = [
 ]
 
 export const skills = [
-  { title: 'Frontend', items: ['HTML', 'CSS', 'JavaScript', 'React.js', 'Next.js', 'Tailwind CSS'] },
+  { title: 'Frontend', items: ['HTML', 'CSS', 'JavaScript', 'TypeScript', 'React.js', 'Next.js', 'Tailwind CSS'] },
   { title: 'Backend', items: ['Node.js', 'Express.js', 'JWT Authentication', 'REST APIs'] },
   { title: 'Database', items: ['MongoDB'] },
   { title: 'AI & Modern Development', items: ['AI API Integration', 'Prompt Engineering', 'AI-assisted Product Development'] },
-  { title: 'Programming', items: ['JavaScript', 'Java'] },
+  { title: 'Programming', items: ['JavaScript', 'TypeScript', 'Java'] },
   { title: 'Core Concepts', items: ['Data Structures and Algorithms', 'Responsive UI', 'Component Architecture', 'RESTful APIs'] },
   { title: 'Tools & Platforms', items: ['Git', 'GitHub', 'VS Code', 'Figma', 'Postman', 'Vercel', 'Render'] },
 ]

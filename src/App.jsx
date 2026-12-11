@@ -3,7 +3,7 @@ import { Routes, Route, Link } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
 import { motion } from 'framer-motion'
 import {
-  ArrowRight, ArrowUpRight, Download, MapPin, CalendarDays, BriefcaseBusiness,
+  ArrowLeft, ArrowRight, ArrowUpRight, Download, MapPin, CalendarDays, BriefcaseBusiness,
   Code2, Server, Database, Sparkles, GraduationCap, Mail,
   Phone, Copy, Check, ExternalLink, Layers3, Cpu, Wrench, Terminal,
   Trophy, GitBranch, Network,
@@ -163,7 +163,7 @@ function Projects() {
           {projects.map((project, index) => {
             const Preview = previewComponents[project.slug]
             return (
-              <Reveal key={project.slug} className={`project-card ${project.featured ? 'project-featured' : ''}`} delay={index * 0.06}>
+              <Reveal key={project.slug} className={`project-card ${project.featured ? 'project-featured' : ''} ${project.slug === 'connectsphere' ? 'project-connect' : ''}`} delay={index * 0.06}>
                 <div className="project-preview"><Preview /></div>
                 <div className="project-content">
                   <div className="project-number">0{index + 1}</div>
@@ -320,7 +320,7 @@ function ProjectDetails() {
   return (
     <>
       <Helmet><title>{project.name} — Aakash Rajput</title><meta name="description" content={project.description} /></Helmet>
-      <header className="case-header"><nav className="container"><Link className="brand" to="/">AAKASH RAJPUT.</Link><Link className="button compact" to="/#projects">← All projects</Link></nav></header>
+      <header className="case-header"><nav className="container"><Link className="brand" to="/">AAKASH RAJPUT.</Link><Link className="button compact" to="/#projects"><ArrowLeft size={16} /> Back to Projects</Link></nav></header>
       <main className="case-page container">
         <Reveal><span className="eyebrow">{project.category}</span><h1>{project.name}</h1><p className="case-lede">{project.description}</p></Reveal>
         <Reveal className="case-preview"><Preview /></Reveal>
